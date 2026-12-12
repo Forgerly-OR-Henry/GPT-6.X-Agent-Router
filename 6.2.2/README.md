@@ -1,4 +1,4 @@
-# GPT-6.X Agent Router: 6.2
+# GPT-6.X Agent Router 6.2.2
 
 A Codex agent-routing skill that prefers GPT-6.2 Sol for routine work and GPT-6.2 Astra for specific difficult problems. It routes routine Computer Use to GPT-6.1 Terra and interactive diagnosis to GPT-6.2 Sol or Astra, depending on the task.
 
@@ -6,7 +6,7 @@ The name identifies the target model family. Only the model and effort combinati
 
 ## Install
 
-The [6.2 release](https://github.com/Forgerly-OR-Henry/GPT-6.X-Agent-Router/releases/tag/v6.2) provides global prompt only, Skill only, and combined ZIPs. See [installation instructions for the ZIPs](../README.md#install-from-a-release).
+Download the ZIPs from [v6.2.2 on GitHub](https://github.com/Forgerly-OR-Henry/GPT-6.X-Agent-Router/releases/tag/v6.2.2). See the [ZIP installation instructions](../README.md#install-from-a-release).
 
 ### Install only the Skill from the repository
 
@@ -18,14 +18,14 @@ You can paste this request directly:
 
 ```text
 Install GPT-6.X Agent Router from https://github.com/Forgerly-OR-Henry/GPT-6.X-Agent-Router.
-Review the repository, then install 6.2/skills/gpt-6-x-agent-router into my personal Codex skills directory.
+Review the repository's main branch, then install 6.2.2/skills/gpt-6-x-agent-router into my personal Codex skills directory.
 Preserve existing local changes and report any installation conflicts instead of overwriting them.
 Verify the installed skill without modifying config.toml or creating custom agent definitions.
 ```
 
 This is the standard installation method. No installation scripts are provided. Codex handles installing the skill files into `$CODEX_HOME/skills/gpt-6-x-agent-router/`, or `~/.codex/skills/gpt-6-x-agent-router/` when `CODEX_HOME` is unset.
 
-The [6.1 baseline](../6.1/README.md) uses the same skill identifier and installation path. Choose one version for that location.
+See the [version list](../README.md) before choosing which version to install in that location.
 
 If the skill does not appear after installation, start a new chat or restart the client.
 
@@ -47,7 +47,7 @@ If the skill does not appear after installation, start a new chat or restart the
 
 The installable skill is in [`skills/gpt-6-x-agent-router`](skills/gpt-6-x-agent-router), relative to this README. The display name is **GPT-6.X Agent Router**; the internal skill identifier is `gpt-6-x-agent-router`.
 
-The [6.2 global working agreements](global-prompt/global-AGENTS.md) and [task progress workflow](global-prompt/instructions/task-progress.md) cover requirement checks, verification status, and blocker reporting. Personal preferences remain excluded. The workflow applies only when progress tracking is warranted. Both files are references outside the skill package; installing the skill does not apply them to Codex.
+The [global working agreements](global-prompt/global-AGENTS.md) and [task progress workflow](global-prompt/instructions/task-progress.md) cover requirement checks, verification status, and blocker reporting. Personal preferences remain excluded. The workflow applies only when progress tracking is warranted. Both files are references outside the skill package; installing the skill does not apply them to Codex.
 
 ## Usage
 
@@ -101,10 +101,10 @@ The source folder and installed copy are separate. Edit this source first, valid
 
 ## Validate
 
-From the repository root, run the bundled Skill Creator validator against `6.2/skills/gpt-6-x-agent-router`:
+From the repository root, run the bundled Skill Creator validator against this version:
 
 ```text
-python <skill-creator-directory>/scripts/quick_validate.py 6.2/skills/gpt-6-x-agent-router
+python <skill-creator-directory>/scripts/quick_validate.py 6.2.2/skills/gpt-6-x-agent-router
 ```
 
 The validator requires PyYAML and checks basic skill structure. Passing it does not establish live model availability, correct routing on every task, task quality, or quota savings. Assess those with representative tasks in the target Codex environment.

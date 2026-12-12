@@ -1,4 +1,4 @@
-# GPT-6.X Agent Router: 6.1 baseline
+# GPT-6.X Agent Router 6.1.0
 
 A Codex agent-routing skill for the GPT-6 series, with GPT-6.1-Sol or GPT-6-Astra as the parent, GPT-6.1-Sol preferred for routine subagent work, GPT-6-Astra specialists for specific difficult problems, and GPT-6.1-Terra dedicated to Computer Use skill execution.
 
@@ -6,7 +6,7 @@ The name identifies the target model family. Only the model and effort combinati
 
 ## Install
 
-The [6.1 release](https://github.com/Forgerly-OR-Henry/GPT-6.X-Agent-Router/releases/tag/v6.1) provides global prompt only, Skill only, and combined ZIPs. See [installation instructions for the ZIPs](../README.md#install-from-a-release).
+Download the ZIPs from [v6.1.0 on GitHub](https://github.com/Forgerly-OR-Henry/GPT-6.X-Agent-Router/releases/tag/v6.1.0). See the [ZIP installation instructions](../README.md#install-from-a-release).
 
 ### Install only the Skill from the repository
 
@@ -18,7 +18,7 @@ You can paste this request directly:
 
 ```text
 Install GPT-6.X Agent Router from https://github.com/Forgerly-OR-Henry/GPT-6.X-Agent-Router.
-Review the repository, then install 6.1/skills/gpt-6-x-agent-router into my personal Codex skills directory.
+Review the repository's main branch, then install 6.1.0/skills/gpt-6-x-agent-router into my personal Codex skills directory.
 Preserve existing local changes and report any installation conflicts instead of overwriting them.
 Verify the installed skill without modifying config.toml or creating custom agent definitions.
 ```
@@ -95,10 +95,10 @@ The source folder and installed copy are separate. Edit this source first, valid
 
 ## Validate
 
-From the repository root, run the bundled Skill Creator validator against `6.1/skills/gpt-6-x-agent-router`:
+From the repository root, run the bundled Skill Creator validator against this version:
 
 ```text
-python <skill-creator-directory>/scripts/quick_validate.py 6.1/skills/gpt-6-x-agent-router
+python <skill-creator-directory>/scripts/quick_validate.py 6.1.0/skills/gpt-6-x-agent-router
 ```
 
 The validator requires PyYAML and checks basic skill structure. Passing it does not establish live model availability, correct routing on every task, task quality, or quota savings. Assess those with representative tasks in the target Codex environment.
